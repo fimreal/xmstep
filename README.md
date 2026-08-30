@@ -1,3 +1,5 @@
+
+
 # xmstep
 zeep life (小米运动) 刷步数 api，支持邮箱/手机账号，支持指定时间
 
@@ -20,7 +22,7 @@ zeep life (小米运动) 刷步数 api，支持邮箱/手机账号，支持指�
 
 用法：
 ```
-    POST/GET '127.0.0.1:3000/run?username=<phone number|email address>&password=<your password>&step=< >&date=2022-12-08%2021:30:00'
+    POST/GET '127.0.0.1:3000/run?username=<phone number|email address>&password=<your password>&step=<integer>&date=2022-12-08%2021:30:00'
 ```
 date 可选，格式例如`2022-12-08%2021:30:00`（中间空格用`%20`替换）
 
